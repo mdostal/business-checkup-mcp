@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.mdostal.audit/reports",
+  "title": "Business Checkup by Dostal Technology",
+  "description": "Outside-in business case study: rivals, their prices, whether AI names it, what to fix first.",
+  "version": "1.0.1",
+  "websiteUrl": "https://audit.mdostal.com/llms.txt",
+  "icons": [
+    { "src": "https://audit.mdostal.com/icon-192.png", "mimeType": "image/png", "sizes": ["192x192"] },
+    { "src": "https://audit.mdostal.com/icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] }
+  ],
+  "remotes": [{ "type": "streamable-http", "url": "https://audit.mdostal.com/mcp" }]
+}
